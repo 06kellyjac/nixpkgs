@@ -241,47 +241,7 @@ in
               in
               lib.concatStringsSep " " [
                 (lib.getExe cfg.package)
-                (escapeSystemdExecArgs (
-                  (flagsToArgs options.flags)
-                  # [
-                  #   (lib.getExe cfg.package)
-                  #   "--uri"
-                  #   options.uri
-                  # ]
-                  # ++ lib.optionals (options.stt-models != null) [
-                  #   "--stt-models"
-                  #   (lib.concatStringsSep " " options.stt-models)
-                  # ]
-                  # ++ lib.optionals (options.stt-streaming-models != null) [
-                  #   "--stt-streaming-models"
-                  #   (lib.concatStringsSep " " options.stt-streaming-models)
-                  # ]
-                  # ++ lib.optionals (options.stt-streaming-models != null) [
-                  #   "--stt-streaming-models"
-                  #   (lib.concatStringsSep " " options.stt-streaming-models)
-                  # ]
-                  # ++ lib.optionals (options.stt-backend != null) [
-                  #   "--stt-backend"
-                  #   options.stt-backend
-                  # ]
-                  # ++ lib.optionals (options.tts-models != null) [
-                  #   "--tts-models"
-                  #   (lib.concatStringsSep " " options.tts-models)
-                  # ]
-                  # ++ lib.optionals (options.tts-voices != null) [
-                  #   "--tts-voices"
-                  #   (lib.concatStringsSep " " options.tts-voices)
-                  # ]
-                  # ++ lib.optionals (options.tts-streaming-models != null) [
-                  #   "--tts-streaming-models"
-                  #   (lib.concatStringsSep " " options.tts-streaming-models)
-                  # ]
-                  # ++ lib.optionals (options.tts-backend != null) [
-                  #   "--tts-backend"
-                  #   options.tts-backend
-                  # ]
-                  # ++ options.extraArgs
-                ))
+                (escapeSystemdExecArgs (flagsToArgs options.flags))
               ];
             CapabilityBoundingSet = "";
             DeviceAllow = "";
