@@ -9,7 +9,7 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "wyoming-openai";
-  version = "0.5.0";
+  version = "0.11.0";
   pyproject = true;
   __structuredAttrs = true;
 
@@ -17,7 +17,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
     owner = "roryeckel";
     repo = "wyoming_openai";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-QGv/F6rIdvTXIryu4L3djPBUTZ+L6WlR1Slw2mGyKf0=";
+    hash = "sha256-hPPCJk4bdBkY7xlKprX3BwtmSvdnK3kdZY/AETyLS9Y=";
   };
 
   patches = [
