@@ -18655,6 +18655,8 @@ self: super: with self; {
 
   retina-face = callPackage ../development/python-modules/retina-face { };
 
+  retrie = callPackage ../development/python-modules/retrie { };
+
   retry = callPackage ../development/python-modules/retry { };
 
   retry-decorator = callPackage ../development/python-modules/retry-decorator { };
@@ -23530,6 +23532,8 @@ self: super: with self; {
   yark = callPackage ../development/python-modules/yark { };
 
   yarl = callPackage ../development/python-modules/yarl { };
+
+  yasbd-lib = callPackage ../development/python-modules/yasbd-lib { };
 
   yaspin = callPackage ../development/python-modules/yaspin { };
 
